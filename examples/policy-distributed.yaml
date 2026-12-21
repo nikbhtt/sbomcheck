@@ -1,0 +1,4 @@
+# License policy for a desktop app shipped to customers. GPL is denied, LGPL and other weak copyleft
+# need review (dynamic linking, notices), unknown licenses need review.
+distribution: distributed
+require_version: true

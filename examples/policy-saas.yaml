@@ -1,0 +1,16 @@
+# License policy for a hosted (SaaS) product. Categories not listed use the built-in saas defaults:
+# permissive and weak copyleft allowed, GPL needs review, AGPL and SSPL denied, unknown needs review.
+distribution: saas
+allow:
+  - LicenseRef-Highcharts-Commercial     # company holds a Highcharts licence
+review:
+  - MPL-2.0                              # legal wants to see file-level copyleft once
+exceptions:
+  - package: pymupdf
+    reason: Artifex commercial licence purchased (PO-2026-118); use the commercial option
+    expires: 2027-06-30
+  - package: mysql-connector-python
+    reason: temporary while migrating to PyMySQL
+    expires: 2026-11-30
+require_version: true
+require_purl: true
